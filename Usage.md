@@ -8,8 +8,7 @@
 | `-ExclusionRules`| Excludes certain checks from the weather report. Options: `'None', 'APIHttpStatus', 'EvtViewerStatus', 'IISW3WPStatus', 'HealthStatus', 'WSPStatus', 'FailedTimerJob'`.|
 
 ### Basic Usage Example
-```powershell
-.\SPSWeather.ps1 -ConfigFile 'contoso-PROD.json'
+`.\SPSWeather.ps1 -ConfigFile 'contoso-PROD.json'`
 
 ### Enable Email Notifications Example
 `.\SPSWeather.ps1 -ConfigFile 'contoso-PROD.json' -EnableSmtp`
