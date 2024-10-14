@@ -12,5 +12,4 @@
 .\SPSWeather.ps1 -ConfigFile 'contoso-PROD.json'
 
 ### Enable Email Notifications Example
-```powershell
-.\SPSWeather.ps1 -ConfigFile 'contoso-PROD.json' -EnableSmtp
+`.\SPSWeather.ps1 -ConfigFile 'contoso-PROD.json' -EnableSmtp`
