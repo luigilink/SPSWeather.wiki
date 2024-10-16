@@ -1,6 +1,3 @@
-
-#### Configuration
-
 # Configuration
 
 To customize the script for your environment, you need to prepare a JSON configuration file. Below is a sample structure for the file:
